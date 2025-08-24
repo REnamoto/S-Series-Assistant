@@ -1,0 +1,73 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36" version="28.1.0">
+  <diagram name="C4 - Container Diagram" id="vG4ZmbSmipQGYtKjvf38">
+    <mxGraphModel dx="1862" dy="1608" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="US3Qt1Y3uxxeLrvNWuGy-5" value="Python AI Engine&#xa;(Scheduled Pipeline)" style="rounded=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;fontStyle=1;container=0;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="672" y="390" width="220" height="300" as="geometry" />
+        </mxCell>
+        <mxCell id="US3Qt1Y3uxxeLrvNWuGy-10" value="Qdrant Vector Database" style="rounded=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="692" y="720" width="180" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="US3Qt1Y3uxxeLrvNWuGy-11" value="AWS Bedrock" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="962" y="650" width="180" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="US3Qt1Y3uxxeLrvNWuGy-12" value="AWS S3 &#xa;(Normas S-Series)" style="rounded=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="502" y="435.75" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="US3Qt1Y3uxxeLrvNWuGy-14" style="endArrow=block;strokeColor=#000000;" edge="1" parent="1" source="US3Qt1Y3uxxeLrvNWuGy-6" target="US3Qt1Y3uxxeLrvNWuGy-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="US3Qt1Y3uxxeLrvNWuGy-15" style="endArrow=block;strokeColor=#000000;" edge="1" parent="1" source="US3Qt1Y3uxxeLrvNWuGy-7" target="US3Qt1Y3uxxeLrvNWuGy-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="US3Qt1Y3uxxeLrvNWuGy-16" style="endArrow=block;strokeColor=#000000;" edge="1" parent="1" source="US3Qt1Y3uxxeLrvNWuGy-8" target="US3Qt1Y3uxxeLrvNWuGy-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="US3Qt1Y3uxxeLrvNWuGy-17" style="endArrow=block;strokeColor=#9673a6;" edge="1" parent="1" source="US3Qt1Y3uxxeLrvNWuGy-9" target="US3Qt1Y3uxxeLrvNWuGy-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="US3Qt1Y3uxxeLrvNWuGy-20" style="endArrow=block;strokeColor=#82b366;" edge="1" parent="1" source="US3Qt1Y3uxxeLrvNWuGy-4" target="US3Qt1Y3uxxeLrvNWuGy-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="US3Qt1Y3uxxeLrvNWuGy-6" value="Extraction" style="rounded=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="682" y="443.25" width="200" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="US3Qt1Y3uxxeLrvNWuGy-7" value="Chunking" style="rounded=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="682" y="507.5" width="200" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="US3Qt1Y3uxxeLrvNWuGy-8" value="Document Embeddings" style="rounded=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="682" y="568.75" width="200" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="US3Qt1Y3uxxeLrvNWuGy-9" value="Qdrant Client (write)" style="rounded=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="682" y="630" width="200" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="US3Qt1Y3uxxeLrvNWuGy-13" style="endArrow=block;strokeColor=#d6b656;" edge="1" parent="1" source="US3Qt1Y3uxxeLrvNWuGy-12" target="US3Qt1Y3uxxeLrvNWuGy-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="US3Qt1Y3uxxeLrvNWuGy-22" value="" style="group" vertex="1" connectable="0" parent="1">
+          <mxGeometry x="952" y="390" width="200" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="US3Qt1Y3uxxeLrvNWuGy-1" value="Laravel Backend&#xa;(Query and Context Builder)" style="rounded=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=12;fontStyle=1;container=0;verticalAlign=top;" vertex="1" parent="US3Qt1Y3uxxeLrvNWuGy-22">
+          <mxGeometry width="200" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="US3Qt1Y3uxxeLrvNWuGy-18" style="endArrow=block;strokeColor=#9673a6;" edge="1" parent="US3Qt1Y3uxxeLrvNWuGy-22" source="US3Qt1Y3uxxeLrvNWuGy-2" target="US3Qt1Y3uxxeLrvNWuGy-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="US3Qt1Y3uxxeLrvNWuGy-19" style="endArrow=block;strokeColor=#6c8ebf;" edge="1" parent="US3Qt1Y3uxxeLrvNWuGy-22" source="US3Qt1Y3uxxeLrvNWuGy-3" target="US3Qt1Y3uxxeLrvNWuGy-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="US3Qt1Y3uxxeLrvNWuGy-2" value="Question Embeddings" style="rounded=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="US3Qt1Y3uxxeLrvNWuGy-22">
+          <mxGeometry x="10" y="53" width="180" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="US3Qt1Y3uxxeLrvNWuGy-3" value="Qdrant Client (read only)" style="rounded=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="US3Qt1Y3uxxeLrvNWuGy-22">
+          <mxGeometry x="10" y="111" width="180" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="US3Qt1Y3uxxeLrvNWuGy-4" value="Build Question / Prompt" style="rounded=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="US3Qt1Y3uxxeLrvNWuGy-22">
+          <mxGeometry x="10" y="170" width="180" height="40" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

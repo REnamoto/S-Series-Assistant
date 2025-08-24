@@ -1,0 +1,58 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36" version="28.1.0">
+  <diagram name="Diagrama de Containers" id="Ygil5DtoZvkvinHAe2V-">
+    <mxGraphModel dx="1497" dy="759" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="CLeZHa-RFpT3eqlE324p-12" value="Frontend Laravel&#xa;(Blade Templates)" style="shape=rectangle;fill=#dae8fc;stroke=#6c8ebf;whiteSpace=wrap;fillColor=#fad7ac;strokeColor=#b46504;" vertex="1" parent="1">
+          <mxGeometry x="748" y="141" width="200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="CLeZHa-RFpT3eqlE324p-28" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#C73500;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=block;fillColor=#fa6800;" edge="1" parent="1" source="CLeZHa-RFpT3eqlE324p-13" target="CLeZHa-RFpT3eqlE324p-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CLeZHa-RFpT3eqlE324p-13" value="Backend Laravel (Controllers &amp; Services)" style="shape=rectangle;fill=#fff2cc;stroke=#d6b656;whiteSpace=wrap;fillColor=#fad7ac;strokeColor=#b46504;" vertex="1" parent="1">
+          <mxGeometry x="723" y="269" width="250" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="CLeZHa-RFpT3eqlE324p-14" value="Laravel DB&#xa;(MySQL)" style="shape=cylinder;fill=#f8cecc;stroke=#b85450;whiteSpace=wrap;fillColor=#fad7ac;strokeColor=#b46504;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1020" y="269" width="121" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="CLeZHa-RFpT3eqlE324p-15" value="Python Modules&#xa;(Extraction, Chunking, Embeddings)" style="shape=rectangle;fill=#e1d5e7;stroke=#9673a6;whiteSpace=wrap;fillColor=#b0e3e6;strokeColor=#0e8088;" vertex="1" parent="1">
+          <mxGeometry x="421.5" y="423" width="229" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="CLeZHa-RFpT3eqlE324p-25" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#C73500;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=block;fillColor=#fa6800;" edge="1" parent="1" source="CLeZHa-RFpT3eqlE324p-16" target="CLeZHa-RFpT3eqlE324p-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CLeZHa-RFpT3eqlE324p-16" value="Qdrant &#xa;(Vector Storage)" style="shape=rectangle;fill=#d5e8d4;stroke=#82b366;whiteSpace=wrap;fillColor=#dae8fc;strokeColor=#6c8ebf;gradientColor=#7ea6e0;" vertex="1" parent="1">
+          <mxGeometry x="753" y="433" width="200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="CLeZHa-RFpT3eqlE324p-29" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#C73500;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=block;fillColor=#fa6800;" edge="1" parent="1" source="CLeZHa-RFpT3eqlE324p-17" target="CLeZHa-RFpT3eqlE324p-12">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="864" y="673" />
+              <mxPoint x="1178" y="673" />
+              <mxPoint x="1178" y="181" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CLeZHa-RFpT3eqlE324p-17" value="AWS Bedrock (LLM para Respostas)" style="shape=rectangle;fill=#ffe6cc;stroke=#d79b00;whiteSpace=wrap;fillColor=#fad7ac;strokeColor=#b46504;" vertex="1" parent="1">
+          <mxGeometry x="755" y="565" width="200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="CLeZHa-RFpT3eqlE324p-18" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;strokeColor=#C73500;rounded=1;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;fillColor=#fa6800;" edge="1" parent="1" source="CLeZHa-RFpT3eqlE324p-12" target="CLeZHa-RFpT3eqlE324p-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CLeZHa-RFpT3eqlE324p-19" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;strokeColor=#C73500;rounded=1;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;fillColor=#fa6800;" edge="1" parent="1" source="CLeZHa-RFpT3eqlE324p-13" target="CLeZHa-RFpT3eqlE324p-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CLeZHa-RFpT3eqlE324p-20" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;strokeColor=#82b366;rounded=1;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="CLeZHa-RFpT3eqlE324p-27" target="CLeZHa-RFpT3eqlE324p-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CLeZHa-RFpT3eqlE324p-21" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;strokeColor=#82b366;" edge="1" parent="1" source="CLeZHa-RFpT3eqlE324p-15" target="CLeZHa-RFpT3eqlE324p-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CLeZHa-RFpT3eqlE324p-27" value="Backend Laravel (Kernel)" style="shape=rectangle;fill=#fff2cc;stroke=#d6b656;whiteSpace=wrap;fillColor=#b0e3e6;strokeColor=#0e8088;" vertex="1" parent="1">
+          <mxGeometry x="411" y="269" width="250" height="100" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
